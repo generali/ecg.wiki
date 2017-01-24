@@ -11,9 +11,14 @@ Der Hostname ist dabei der menschlich lesbare Name, um eine Suche nach der Metri
 Die Bezeichnung der Metrik ergib sich aus folgender Übersicht, die die bereits reservierten Bezeichnungen berücksichtig. **Hinweis:** Sollte eine neue Metrik erforderlich sein, ist diese hier von dem Autor zu erfassen, so dass keine Metriken redundant oder missverständlich genutzt werden.
 
 Metrik: **ECG1.temperatur**
+
 System: ECG1
+
 Sensor: Termperatur
+
 Wertebereich: -30 - +80
+
+---
 
 Metrik: **ECG1.pressuremat**
 
@@ -23,6 +28,7 @@ Sensor: Trittmatte
 
 Wertebereich: 0/1
 
+---
 
 Metrik: **ECG.SNO2**
 
@@ -32,6 +38,7 @@ Sensor: Gas
 
 Wertebereich: 0 - 255
 
+---
 
 Metrik: **ECG1.bluetooth**
 
@@ -40,4 +47,6 @@ System: ECG1
 Sensor: Bluetooth Mac-Adresse
 
 Wertebereich: 0/1
+
+---
 
