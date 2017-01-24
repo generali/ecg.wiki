@@ -4,7 +4,7 @@ In Bash-Shellskript kann hierzu der Hostname genutzt werden. In Bash kann ergän
 
 Beispiel Bash:
 MYHOSTNAME=``hostname``
-MYSERIAL=`cat /proc/cpuinfo | grep Serial | cut -d ' ' -f 2``
+MYSERIAL=``cat /proc/cpuinfo | grep Serial | cut -d ' ' -f 2``
 
 ---
 Name      System  Serial
