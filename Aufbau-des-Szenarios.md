@@ -1,3 +1,5 @@
+Im Rahmen des Projektaufbaus werden einer oder mehrere Raspberrys zur Entwicklung genutzt. Damit eine zentrale Erfassung, sowie Logikverarbeitung für die Eskalationsprozesse, genutzt kann, ist eine Zentralisierung erforderlich. Im Rahmen des Contest steht vorrangig die "neue Technologie" im Fokus.
+
 1. Die Sensoren ermitteln durch selbstentwickelte Programme die Messwerte der Sensoren.
 Die ermittelten Messwerte werden in einem ersten Schritt an der Konsole ausgegeben oder in einer lokalen Datenablage vorgehalten. Da die Daten später mit anderen Sensordaten (ggf. auch anderen Rasperrys) zusammengeführt werden können, ist eine properitäre Datenablage zu vermeiden.
 
