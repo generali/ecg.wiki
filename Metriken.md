@@ -16,17 +16,28 @@ Sensor: Termperatur
 Wertebereich: -30 - +80
 
 Metrik: **ECG1.pressuremat**
+
 System: ECG1
+
 Sensor: Trittmatte
+
 Wertebereich: 0/1
 
+
 Metrik: **ECG.SNO2**
+
 System: ECG1
+
 Sensor: Gas
+
 Wertebereich: 0 - 255
 
+
 Metrik: **ECG1.bluetooth**
+
 System: ECG1
+
 Sensor: Bluetooth Mac-Adresse
+
 Wertebereich: 0/1
 
