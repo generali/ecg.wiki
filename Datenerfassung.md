@@ -1,0 +1,4 @@
+- Daten werden auf dem System durch ein Programm ermittelt
+- die Daten werden per JSON (REST) an einen zentralen Server gemeldet
+- die Datensüpeicherung/Visualisierung erfolgt (bis auf Weiteres) durch den zentralen Dienst
+- eine Änderung auf einen anderen, vielleicht auch lokalen Dienst, kann zu einem späteren Zeitpunkt erfolgen
