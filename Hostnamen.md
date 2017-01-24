@@ -3,7 +3,7 @@ Um eine deutlichere Unterscheidung und auch Skripte so dynamisch zu gestalten, d
 In Bash-Shellskript kann hierzu der Hostname genutzt werden. In Bash kann ergänzend hierzu auch die Seriennummer genutzt werden.
 
 Beispiel Bash:
-MYHOSTNAME=`hostname`
+MYHOSTNAME=``hostname``
 MYSERIAL=`cat /proc/cpuinfo | grep Serial | cut -d ' ' -f 2``
 
 ---
