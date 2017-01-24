@@ -8,4 +8,5 @@ MYSERIAL=``cat /proc/cpuinfo | grep Serial | cut -d ' ' -f 2``
 
 ---
 Name      System  Serial
+
 René:     ECG1    000000004871fae9
